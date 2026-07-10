@@ -1,4 +1,4 @@
-import qrcode
+import qrcode # type: ignore
 import sys
 
 def generate_qr(data, outputFile="qrcode.png", fillColor="black", backColor="white", border=4, boxSize=10):
